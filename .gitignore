@@ -1,0 +1,41 @@
+# STM32CubeIDE build output
+/Debug/
+/Release/
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.o
+*.d
+*.su
+*.cyclo
+
+# STM32CubeIDE metadata
+.settings/
+.metadata/
+RemoteSystemsTempFiles/
+
+# Eclipse/IDE files
+.apt_generated/
+.factorypath
+.classpath
+.loadpath
+
+# Debug and editor artifacts
+*.launch.log
+*.log
+*.launch.user
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS system files
+.DS_Store
